@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>APP_BEARER</key>
+	<string>diettrack-secret-001</string>
+	<key>PROXY_BASE_URL</key>
+	<string>https://diet-trackproxy-79owl81mx-alvi-morenos-projects.vercel.app/api</string>
+	<key>UILaunchScreen</key>
+	<false/>
+</dict>
+</plist>

@@ -6,6 +6,11 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		458648F32ED1F92F00B17294 /* StoreKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 458648F22ED1F92F00B17294 /* StoreKit.framework */; };
+		45CEB9332E4239A700E8A63C /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 45CEB9322E4239A700E8A63C /* LaunchScreen.storyboard */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		45B134752E3CF1D600D1AD39 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -24,25 +29,40 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		45B134642E3CF1D400D1AD39 /* diet-track.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "diet-track.app"; sourceTree = BUILT_PRODUCTS_DIR; };
-		45B134742E3CF1D600D1AD39 /* diet-trackTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "diet-trackTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
-		45B1347E2E3CF1D600D1AD39 /* diet-trackUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "diet-trackUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		458648F22ED1F92F00B17294 /* StoreKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = StoreKit.framework; path = System/Library/Frameworks/StoreKit.framework; sourceTree = SDKROOT; };
+		45B134642E3CF1D400D1AD39 /* bimi.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = bimi.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		45B134742E3CF1D600D1AD39 /* bimiTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = bimiTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		45B1347E2E3CF1D600D1AD39 /* bimiUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = bimiUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		45CEB9322E4239A700E8A63C /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		45CDB1902E9FA9F20046E776 /* Exceptions for "bimi" folder in "bimi" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 45B134632E3CF1D400D1AD39 /* bimi */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		45B134662E3CF1D400D1AD39 /* diet-track */ = {
+		45B134662E3CF1D400D1AD39 /* bimi */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = "diet-track";
+			exceptions = (
+				45CDB1902E9FA9F20046E776 /* Exceptions for "bimi" folder in "bimi" target */,
+			);
+			path = bimi;
 			sourceTree = "<group>";
 		};
-		45B134772E3CF1D600D1AD39 /* diet-trackTests */ = {
+		45B134772E3CF1D600D1AD39 /* bimiTests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = "diet-trackTests";
+			path = bimiTests;
 			sourceTree = "<group>";
 		};
-		45B134812E3CF1D600D1AD39 /* diet-trackUITests */ = {
+		45B134812E3CF1D600D1AD39 /* bimiUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = "diet-trackUITests";
+			path = bimiUITests;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -52,6 +72,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				458648F32ED1F92F00B17294 /* StoreKit.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -72,22 +93,32 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		458648F12ED1F92F00B17294 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				458648F22ED1F92F00B17294 /* StoreKit.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 		45B1345B2E3CF1D400D1AD39 = {
 			isa = PBXGroup;
 			children = (
-				45B134662E3CF1D400D1AD39 /* diet-track */,
-				45B134772E3CF1D600D1AD39 /* diet-trackTests */,
-				45B134812E3CF1D600D1AD39 /* diet-trackUITests */,
+				45B134662E3CF1D400D1AD39 /* bimi */,
+				45B134772E3CF1D600D1AD39 /* bimiTests */,
+				45B134812E3CF1D600D1AD39 /* bimiUITests */,
 				45B134652E3CF1D400D1AD39 /* Products */,
+				45CEB9322E4239A700E8A63C /* LaunchScreen.storyboard */,
+				458648F12ED1F92F00B17294 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
 		45B134652E3CF1D400D1AD39 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				45B134642E3CF1D400D1AD39 /* diet-track.app */,
-				45B134742E3CF1D600D1AD39 /* diet-trackTests.xctest */,
-				45B1347E2E3CF1D600D1AD39 /* diet-trackUITests.xctest */,
+				45B134642E3CF1D400D1AD39 /* bimi.app */,
+				45B134742E3CF1D600D1AD39 /* bimiTests.xctest */,
+				45B1347E2E3CF1D600D1AD39 /* bimiUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -95,9 +126,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		45B134632E3CF1D400D1AD39 /* diet-track */ = {
+		45B134632E3CF1D400D1AD39 /* bimi */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 45B134882E3CF1D600D1AD39 /* Build configuration list for PBXNativeTarget "diet-track" */;
+			buildConfigurationList = 45B134882E3CF1D600D1AD39 /* Build configuration list for PBXNativeTarget "bimi" */;
 			buildPhases = (
 				45B134602E3CF1D400D1AD39 /* Sources */,
 				45B134612E3CF1D400D1AD39 /* Frameworks */,
@@ -108,18 +139,18 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				45B134662E3CF1D400D1AD39 /* diet-track */,
+				45B134662E3CF1D400D1AD39 /* bimi */,
 			);
-			name = "diet-track";
+			name = bimi;
 			packageProductDependencies = (
 			);
 			productName = "diet-track";
-			productReference = 45B134642E3CF1D400D1AD39 /* diet-track.app */;
+			productReference = 45B134642E3CF1D400D1AD39 /* bimi.app */;
 			productType = "com.apple.product-type.application";
 		};
-		45B134732E3CF1D600D1AD39 /* diet-trackTests */ = {
+		45B134732E3CF1D600D1AD39 /* bimiTests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 45B1348B2E3CF1D600D1AD39 /* Build configuration list for PBXNativeTarget "diet-trackTests" */;
+			buildConfigurationList = 45B1348B2E3CF1D600D1AD39 /* Build configuration list for PBXNativeTarget "bimiTests" */;
 			buildPhases = (
 				45B134702E3CF1D600D1AD39 /* Sources */,
 				45B134712E3CF1D600D1AD39 /* Frameworks */,
@@ -131,18 +162,18 @@
 				45B134762E3CF1D600D1AD39 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
-				45B134772E3CF1D600D1AD39 /* diet-trackTests */,
+				45B134772E3CF1D600D1AD39 /* bimiTests */,
 			);
-			name = "diet-trackTests";
+			name = bimiTests;
 			packageProductDependencies = (
 			);
 			productName = "diet-trackTests";
-			productReference = 45B134742E3CF1D600D1AD39 /* diet-trackTests.xctest */;
+			productReference = 45B134742E3CF1D600D1AD39 /* bimiTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
-		45B1347D2E3CF1D600D1AD39 /* diet-trackUITests */ = {
+		45B1347D2E3CF1D600D1AD39 /* bimiUITests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 45B1348E2E3CF1D600D1AD39 /* Build configuration list for PBXNativeTarget "diet-trackUITests" */;
+			buildConfigurationList = 45B1348E2E3CF1D600D1AD39 /* Build configuration list for PBXNativeTarget "bimiUITests" */;
 			buildPhases = (
 				45B1347A2E3CF1D600D1AD39 /* Sources */,
 				45B1347B2E3CF1D600D1AD39 /* Frameworks */,
@@ -154,13 +185,13 @@
 				45B134802E3CF1D600D1AD39 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
-				45B134812E3CF1D600D1AD39 /* diet-trackUITests */,
+				45B134812E3CF1D600D1AD39 /* bimiUITests */,
 			);
-			name = "diet-trackUITests";
+			name = bimiUITests;
 			packageProductDependencies = (
 			);
 			productName = "diet-trackUITests";
-			productReference = 45B1347E2E3CF1D600D1AD39 /* diet-trackUITests.xctest */;
+			productReference = 45B1347E2E3CF1D600D1AD39 /* bimiUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 /* End PBXNativeTarget section */
@@ -186,7 +217,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 45B1345F2E3CF1D400D1AD39 /* Build configuration list for PBXProject "diet-track" */;
+			buildConfigurationList = 45B1345F2E3CF1D400D1AD39 /* Build configuration list for PBXProject "bimi" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -200,9 +231,9 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				45B134632E3CF1D400D1AD39 /* diet-track */,
-				45B134732E3CF1D600D1AD39 /* diet-trackTests */,
-				45B1347D2E3CF1D600D1AD39 /* diet-trackUITests */,
+				45B134632E3CF1D400D1AD39 /* bimi */,
+				45B134732E3CF1D600D1AD39 /* bimiTests */,
+				45B1347D2E3CF1D600D1AD39 /* bimiUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -212,6 +243,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				45CEB9332E4239A700E8A63C /* LaunchScreen.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -258,12 +290,12 @@
 /* Begin PBXTargetDependency section */
 		45B134762E3CF1D600D1AD39 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 45B134632E3CF1D400D1AD39 /* diet-track */;
+			target = 45B134632E3CF1D400D1AD39 /* bimi */;
 			targetProxy = 45B134752E3CF1D600D1AD39 /* PBXContainerItemProxy */;
 		};
 		45B134802E3CF1D600D1AD39 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 45B134632E3CF1D400D1AD39 /* diet-track */;
+			target = 45B134632E3CF1D400D1AD39 /* bimi */;
 			targetProxy = 45B1347F2E3CF1D600D1AD39 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
@@ -321,12 +353,14 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				INFOPLIST_EXPAND_BUILD_SETTINGS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
-				ONLY_ACTIVE_ARCH = YES;
+				ONLY_ACTIVE_ARCH = NO;
 				SDKROOT = iphoneos;
+				STRINGS_FILE_INFOPLIST_RENAME = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 			};
@@ -378,11 +412,13 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				INFOPLIST_EXPAND_BUILD_SETTINGS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
+				STRINGS_FILE_INFOPLIST_RENAME = YES;
 				SWIFT_COMPILATION_MODE = wholemodule;
 				VALIDATE_PRODUCT = YES;
 			};
@@ -393,27 +429,41 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
+				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_ASSET_PATHS = "\"diet-track/Preview Content\"";
+				DEVELOPMENT_ASSET_PATHS = "";
 				DEVELOPMENT_TEAM = 4XAN4968JF;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = bimi/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Bimi;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
+				INFOPLIST_KEY_NSCameraUsageDescription = "We need camera access to take photos of your meals for nutrition analysis.";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "We need permission to save analyzed meal photos to your photo library.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "We need photo library access to select existing meal photos for nutrition analysis.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen.storyboard;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "moreno.diet-track";
+				MARKETING_VERSION = 1.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.moreno.bimi;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
 		};
@@ -422,27 +472,41 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
+				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_ASSET_PATHS = "\"diet-track/Preview Content\"";
+				DEVELOPMENT_ASSET_PATHS = "";
 				DEVELOPMENT_TEAM = 4XAN4968JF;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = bimi/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Bimi;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
+				INFOPLIST_KEY_NSCameraUsageDescription = "We need camera access to take photos of your meals for nutrition analysis.";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "We need permission to save analyzed meal photos to your photo library.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "We need photo library access to select existing meal photos for nutrition analysis.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen.storyboard;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "moreno.diet-track";
+				MARKETING_VERSION = 1.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.moreno.bimi;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Release;
 		};
@@ -454,14 +518,18 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 4XAN4968JF;
 				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "moreno.diet-trackTests";
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/diet-track.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/diet-track";
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/bimi.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/bimi";
 			};
 			name = Debug;
 		};
@@ -473,14 +541,18 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 4XAN4968JF;
 				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "moreno.diet-trackTests";
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/diet-track.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/diet-track";
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/bimi.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/bimi";
 			};
 			name = Release;
 		};
@@ -491,12 +563,17 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 4XAN4968JF;
 				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "moreno.diet-trackUITests";
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 				TEST_TARGET_NAME = "diet-track";
 			};
 			name = Debug;
@@ -508,12 +585,17 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 4XAN4968JF;
 				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "moreno.diet-trackUITests";
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 				TEST_TARGET_NAME = "diet-track";
 			};
 			name = Release;
@@ -521,7 +603,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		45B1345F2E3CF1D400D1AD39 /* Build configuration list for PBXProject "diet-track" */ = {
+		45B1345F2E3CF1D400D1AD39 /* Build configuration list for PBXProject "bimi" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				45B134862E3CF1D600D1AD39 /* Debug */,
@@ -530,7 +612,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		45B134882E3CF1D600D1AD39 /* Build configuration list for PBXNativeTarget "diet-track" */ = {
+		45B134882E3CF1D600D1AD39 /* Build configuration list for PBXNativeTarget "bimi" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				45B134892E3CF1D600D1AD39 /* Debug */,
@@ -539,7 +621,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		45B1348B2E3CF1D600D1AD39 /* Build configuration list for PBXNativeTarget "diet-trackTests" */ = {
+		45B1348B2E3CF1D600D1AD39 /* Build configuration list for PBXNativeTarget "bimiTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				45B1348C2E3CF1D600D1AD39 /* Debug */,
@@ -548,7 +630,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		45B1348E2E3CF1D600D1AD39 /* Build configuration list for PBXNativeTarget "diet-trackUITests" */ = {
+		45B1348E2E3CF1D600D1AD39 /* Build configuration list for PBXNativeTarget "bimiUITests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				45B1348F2E3CF1D600D1AD39 /* Debug */,
